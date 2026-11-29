@@ -32,7 +32,7 @@ const experiences = [
     company: "CloudZenia",
     period: "Jan 2026 – Present",
     description:
-      "Implemented AWS Ccoud services and various cloud based optimizations for clients thereby reducing client costs.",
+      "Implemented AWS Cloud services and various cloud based optimizations for clients thereby reducing client costs.",
     icon: <FaAws className="text-[#FF4800] text-lg" />,
   },
   {
